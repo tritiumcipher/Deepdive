@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+    <RootNamespace>DesktopAgent.Tests</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <Using Include="System.IO" />
+    <Using Include="Xunit" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.11.1" />
+    <PackageReference Include="xunit" Version="2.9.2" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\DesktopAgent.Core\DesktopAgent.Core.csproj" />
+    <ProjectReference Include="..\..\src\DesktopAgent.Automation\DesktopAgent.Automation.csproj" />
+    <ProjectReference Include="..\..\src\DesktopAgent.AI\DesktopAgent.AI.csproj" />
+    <ProjectReference Include="..\..\src\DesktopAgent.Vision\DesktopAgent.Vision.csproj" />
+    <ProjectReference Include="..\..\src\DesktopAgent.Speech\DesktopAgent.Speech.csproj" />
+    <ProjectReference Include="..\..\src\DesktopAgent.Storage\DesktopAgent.Storage.csproj" />
+    <ProjectReference Include="..\..\src\DesktopAgent.AppAdapters\DesktopAgent.AppAdapters.csproj" />
+  </ItemGroup>
+</Project>

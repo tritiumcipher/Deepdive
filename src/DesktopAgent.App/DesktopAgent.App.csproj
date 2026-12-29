@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <RootNamespace>DesktopAgent.App</RootNamespace>
+    <AssemblyName>OfflineDesktopAgent</AssemblyName>
+    <ApplicationTitle>Offline Desktop Agent</ApplicationTitle>
+  </PropertyGroup>
+  <ItemGroup>
+    <Using Include="System.IO" />
+    <ProjectReference Include="..\DesktopAgent.Core\DesktopAgent.Core.csproj" />
+    <ProjectReference Include="..\DesktopAgent.Automation\DesktopAgent.Automation.csproj" />
+    <ProjectReference Include="..\DesktopAgent.AI\DesktopAgent.AI.csproj" />
+    <ProjectReference Include="..\DesktopAgent.Vision\DesktopAgent.Vision.csproj" />
+    <ProjectReference Include="..\DesktopAgent.Speech\DesktopAgent.Speech.csproj" />
+    <ProjectReference Include="..\DesktopAgent.Storage\DesktopAgent.Storage.csproj" />
+    <ProjectReference Include="..\DesktopAgent.AppAdapters\DesktopAgent.AppAdapters.csproj" />
+  </ItemGroup>
+</Project>

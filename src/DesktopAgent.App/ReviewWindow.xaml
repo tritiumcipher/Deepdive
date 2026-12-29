@@ -1,0 +1,25 @@
+<Window x:Class="DesktopAgent.App.ReviewWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Review"
+        Width="520" Height="92"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        Topmost="True"
+        ShowInTaskbar="False"
+        ResizeMode="NoResize"
+        WindowStartupLocation="Manual">
+    <Border Background="#F21B2430" CornerRadius="16" Padding="14,10">
+        <DockPanel>
+            <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" VerticalAlignment="Center">
+                <Button Content="Allow" Click="Allow_Click" Style="{StaticResource BarButton}" Margin="0,0,8,0"/>
+                <Button Content="Deny" Click="Deny_Click" Style="{StaticResource BarStopButton}"/>
+            </StackPanel>
+            <StackPanel>
+                <TextBlock Text="A review is pending" Foreground="#FBBF24" FontWeight="SemiBold"/>
+                <TextBlock x:Name="MessageText" Foreground="White" TextWrapping="Wrap" Margin="0,4,12,0"/>
+            </StackPanel>
+        </DockPanel>
+    </Border>
+</Window>

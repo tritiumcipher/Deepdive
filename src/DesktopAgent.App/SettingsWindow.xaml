@@ -1,0 +1,44 @@
+<Window x:Class="DesktopAgent.App.SettingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Settings" Height="600" Width="560"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize">
+    <DockPanel Margin="16">
+        <StackPanel DockPanel.Dock="Bottom" Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button Content="Save" Click="Save_Click"/>
+            <Button Content="Cancel" Click="Cancel_Click" Background="#4A5562"/>
+        </StackPanel>
+        <StackPanel>
+            <TextBlock Text="Resource profile" FontWeight="SemiBold"/>
+            <ComboBox x:Name="ProfileBox" Margin="0,4,0,10">
+                <ComboBoxItem Content="LowMemory"/>
+                <ComboBoxItem Content="Balanced"/>
+                <ComboBoxItem Content="Custom"/>
+            </ComboBox>
+            <TextBlock Text="Model path"/>
+            <TextBox x:Name="ModelPathBox" Margin="0,4,0,10"/>
+            <TextBlock Text="llama.cpp CPU runtime directory"/>
+            <TextBox x:Name="RuntimeBox" Margin="0,4,0,10"/>
+            <WrapPanel>
+                <StackPanel Width="160" Margin="0,0,12,10"><TextBlock Text="Context length"/><TextBox x:Name="ContextBox"/></StackPanel>
+                <StackPanel Width="160" Margin="0,0,12,10"><TextBlock Text="CPU threads"/><TextBox x:Name="ThreadsBox"/></StackPanel>
+                <StackPanel Width="160" Margin="0,0,12,10"><TextBlock Text="Max tokens"/><TextBox x:Name="TokensBox"/></StackPanel>
+                <StackPanel Width="160" Margin="0,0,12,10"><TextBlock Text="Unload idle seconds"/><TextBox x:Name="UnloadBox"/></StackPanel>
+            </WrapPanel>
+            <TextBlock Text="Action speed"/>
+            <ComboBox x:Name="SpeedBox" Margin="0,4,0,10">
+                <ComboBoxItem Content="Deliberate"/>
+                <ComboBoxItem Content="Balanced"/>
+                <ComboBoxItem Content="Fast"/>
+            </ComboBox>
+            <CheckBox x:Name="VoiceBox" Content="Enable optional offline voice" Margin="0,0,0,6"/>
+            <CheckBox x:Name="VisionBox" Content="Enable optional Gemma vision (loads projector, higher RAM)" Margin="0,0,0,6"/>
+            <CheckBox x:Name="RetainBox" Content="Retain temporary screen or audio captures" Margin="0,0,0,6"/>
+            <TextBlock x:Name="ResourceText" Text="Resources: --" TextWrapping="Wrap" Margin="0,8,0,6" Foreground="#5B6775"/>
+            <TextBlock Text="Screen and audio captures stay on this computer and are deleted after use unless retention is enabled. Nothing is uploaded or used for training." TextWrapping="Wrap" Foreground="#5B6775"/>
+            <TextBlock Text="Ctrl+Space shows or hides the control bar. Esc twice stops the current task. Move the mouse to take over." TextWrapping="Wrap" Margin="0,6,0,0" Foreground="#5B6775"/>
+            <TextBlock Text="GPU acceleration is permanently disabled." Foreground="#9B2C2C" Margin="0,8,0,0"/>
+        </StackPanel>
+    </DockPanel>
+</Window>
