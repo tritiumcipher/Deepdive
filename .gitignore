@@ -15,4 +15,6 @@ cache/
 *.db
 *.db-shm
 *.db-wal
-
+# Newly generated publish/layout outputs (previously tracked files under
+# artifacts/offline-layout/ remain tracked until explicitly untracked).
+artifacts/
